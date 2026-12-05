@@ -1,3 +1,11 @@
+// ===== PAYMENT LINKS =====
+// Paste your PayPal (or Razorpay) payment link for each package between the quotes.
+// While a link is empty, the "Book & pay" button opens WhatsApp instead.
+const PAY_LINKS = {
+  'vastu-check': '',     // Pre-Purchase Vastu Check, $49
+  'vastu-complete': '',  // Complete Home Vastu Consultation, $149
+  'vastu-design': ''     // Vastu Design Planning, $150 advance
+};
 {
   // mobile menu
   const btn = document.querySelector('.menu-btn');
@@ -7,6 +15,12 @@
       const open = nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
+  }
+
+  // payment buttons: use the payment link when one is set
+  for (const a of document.querySelectorAll('a[data-pay]')) {
+    const link = PAY_LINKS[a.dataset.pay];
+    if (link) { a.href = link; a.target = '_blank'; a.rel = 'noopener'; }
   }
 
   // footer year
