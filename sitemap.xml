@@ -1,19 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://trimahi.homes/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/construction</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/interiors</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/home-theatre</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/ai-studio</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/shop</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/about</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/contact</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/terms</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/privacy</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/refund</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/shipping</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/blog/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/blog/house-construction-cost-india</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/blog/3d-render-before-building</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://trimahi.homes/blog/vastu-tips-new-home</loc><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://trimahi.homes/</loc></url>
+<url><loc>https://trimahi.homes/construction</loc></url>
+<url><loc>https://trimahi.homes/interiors</loc></url>
+<url><loc>https://trimahi.homes/home-theatre</loc></url>
+<url><loc>https://trimahi.homes/ai-studio</loc></url>
+<url><loc>https://trimahi.homes/shop</loc></url>
+<url><loc>https://trimahi.homes/about</loc></url>
+<url><loc>https://trimahi.homes/contact</loc></url>
+<url><loc>https://trimahi.homes/terms</loc></url>
+<url><loc>https://trimahi.homes/privacy</loc></url>
+<url><loc>https://trimahi.homes/refund</loc></url>
+<url><loc>https://trimahi.homes/shipping</loc></url>
+<url><loc>https://trimahi.homes/blog/</loc></url>
+<url><loc>https://trimahi.homes/blog/house-construction-cost-india</loc></url>
+<url><loc>https://trimahi.homes/blog/3d-render-before-building</loc></url>
+<url><loc>https://trimahi.homes/blog/vastu-tips-new-home</loc></url>
+<url><loc>https://trimahi.homes/india/</loc></url>
+<url><loc>https://trimahi.homes/global/</loc></url>
+<url><loc>https://trimahi.homes/india/luxury-homes/</loc></url>
+<url><loc>https://trimahi.homes/india/hospitals/</loc></url>
+<url><loc>https://trimahi.homes/india/hotels/</loc></url>
+<url><loc>https://trimahi.homes/india/commercial/</loc></url>
+<url><loc>https://trimahi.homes/india/interiors/</loc></url>
+<url><loc>https://trimahi.homes/india/architecture/</loc></url>
+<url><loc>https://trimahi.homes/india/projects/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-courtyard-house/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-long-veranda/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-window-library/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-green-alcove/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-garden-clinic/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-daylight-centre/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-corner-house/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/indigo-corner/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/monsoon-lodge/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-arrival-court/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-linen-room/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-sunday-room/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-lightwell/</loc></url>
+<url><loc>https://trimahi.homes/india/signature/the-screen-house/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-courtyard-house/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-long-veranda/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-window-library/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-green-alcove/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-garden-clinic/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-daylight-centre/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-corner-house/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/indigo-corner/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/monsoon-lodge/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-arrival-court/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-linen-room/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-sunday-room/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-lightwell/</loc></url>
+<url><loc>https://trimahi.homes/global/signature/the-screen-house/</loc></url>
+<url><loc>https://trimahi.homes/journal/</loc></url>
+<url><loc>https://trimahi.homes/journal/compare-construction-quotes/</loc></url>
+<url><loc>https://trimahi.homes/journal/house-construction-budget-india/</loc></url>
+<url><loc>https://trimahi.homes/journal/architect-and-contractor-responsibilities/</loc></url>
+<url><loc>https://trimahi.homes/journal/courtyard-kitchen-layout/</loc></url>
+<url><loc>https://trimahi.homes/journal/window-seat-design/</loc></url>
+<url><loc>https://trimahi.homes/journal/dining-bench-layout/</loc></url>
+<url><loc>https://trimahi.homes/journal/facade-screen-sample/</loc></url>
+<url><loc>https://trimahi.homes/journal/reuse-furniture-before-renovating/</loc></url>
+<url><loc>https://trimahi.homes/journal/interior-material-samples/</loc></url>
+<url><loc>https://trimahi.homes/journal/exterior-render-camera-brief/</loc></url>
+<url><loc>https://trimahi.homes/journal/architectural-walkthrough-storyboard/</loc></url>
+<url><loc>https://trimahi.homes/journal/architectural-rendering-costs/</loc></url>
+<url><loc>https://trimahi.homes/journal/outsource-cad-drafting/</loc></url>
+<url><loc>https://trimahi.homes/journal/revit-modelling-handoff/</loc></url>
+<url><loc>https://trimahi.homes/journal/architectural-post-production/</loc></url>
+<url><loc>https://trimahi.homes/journal/remote-architecture-team-workflow/</loc></url>
+<url><loc>https://trimahi.homes/journal/hire-or-outsource-architecture/</loc></url>
+<url><loc>https://trimahi.homes/journal/architectural-review-checklist/</loc></url>
+<url><loc>https://trimahi.homes/global/contact/</loc></url>
 </urlset>

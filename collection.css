@@ -1,0 +1,51 @@
+.collection,.titlePage,.registerHead{padding-top:clamp(132px,12vw,210px)}
+.collection h1,.titlePage h1,.registerHead h1{margin:16px 0 24px;overflow-wrap:anywhere}
+.collection p,.registerHead p,.registerIntro p{max-width:58ch;margin-bottom:20px}
+.places{display:flex;flex-wrap:wrap;gap:8px 22px;border-bottom:1px solid #97877777;padding-bottom:12px;margin-bottom:32px}
+.collection .places{margin-top:48px}
+.places button{min-height:42px;border-bottom:2px solid transparent;opacity:.72;font-size:15px}
+.places [aria-pressed=true]{border-color:currentColor;opacity:1}
+.storyCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3vw}
+.storyCard>div,.panel,.collectionLead{position:relative;overflow:hidden;isolation:isolate}
+.storyCard>div{aspect-ratio:1.5;margin-bottom:20px}
+.storyCard h3{margin:10px 0;font-size:clamp(25px,3vw,56px)}
+.fullScene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:scale 1.4s}
+.collectionLead{display:flex;align-items:end;padding:var(--pad);min-height:64svh;color:white;background:#261b14}
+.collectionLead:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#110805df,transparent 80%)}
+.collectionLead>div{z-index:1}
+.collectionLead h2{margin:15px 0}
+.collectionLead .eyebrow{color:white}
+.storyCard:hover .fullScene,.storyCard:hover .art b,.collectionLead:hover img{scale:1.035}
+.art .quad{width:max(203cqw,304.5cqh);height:max(135.34cqw,203cqh)}
+.q3{background-image:url('/signature3.webp')}.q4{background-image:url('/signature4.webp')}
+.nw,.ne{top:-1%}.sw,.se{bottom:-1%}.nw,.sw{left:-1%}.ne,.se{right:-1%}
+.titlePage{padding-bottom:45px}
+.panel{aspect-ratio:1.78}
+.chapter section{display:grid;grid-template-columns:1fr 2fr 2fr;gap:3vw;align-items:start;padding-block:clamp(40px,6vw,110px)}
+.chapter section h2{font-size:clamp(34px,4.1vw,80px);margin:0}
+.chapter small,.entry small{color:var(--brand)}
+.storyEnd{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.courtMap{display:grid;grid-template-columns:1fr 1.3fr;grid-template-rows:52px 120px 52px;max-width:580px;gap:5px}
+.courtMap button,.courtMap span{padding:10px;background:var(--night);color:white;text-align:center;display:grid;place-items:center}
+.courtMap button:first-child,.courtMap button:nth-child(3){grid-column:2}
+.courtMap button:nth-child(2){grid-row:2}.courtMap span{grid-column:2;grid-row:2;background:radial-gradient(circle,#53624b 40px,#c7cebb 41px);font-size:13px}
+.entry summary{display:grid;grid-template-columns:44px 1fr minmax(135px,22%);gap:16px;align-items:center;padding:24px 0;font:400 clamp(22px,2.5vw,42px) Fraunces,serif}
+.entry summary small{display:block;margin-top:6px}
+.entry summary span:last-child{font:16px 'Work Sans'}
+.entry>div{padding:10px 0 28px 60px;max-width:64ch}
+.entry p{margin-block:16px}.register .small{margin-top:32px}
+@media(max-width:760px){
+ .storyCards,.chapter section{grid-template-columns:1fr;gap:22px}
+ .panel{aspect-ratio:1.15}
+ .entry summary{grid-template-columns:1fr 92px;gap:10px}
+ .entry summary>small{display:none}.entry>div{padding-left:0}
+ .entry summary span:last-child{font-size:14px}
+ .places{gap:4px 14px}.places button{font-size:14px}
+ .collectionLead{min-height:48svh;padding-block:38px}
+}
+
+.nationalArea{max-width:23ch;line-height:1.1;margin:18px 0 22px;text-wrap:balance}
+.registerHead .nationalArea{font-size:clamp(26px,3.2vw,56px);color:#efce93;max-width:38ch}
+.register .places{margin:26px 0 10px}
+.register h2{margin:16px 0}
+:lang(hi) .nationalArea{line-height:1.38}

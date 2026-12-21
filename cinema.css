@@ -1,0 +1,120 @@
+/* Shared editorial rhythm */
+:root{--cut:cubic-bezier(.2,.68,.22,1)}
+:where(p,h1,h2,h3){text-wrap:pretty}
+:where(a,button,summary):focus-visible{outline:2px solid currentColor;outline-offset:4px}
+header:not(.solid){background:linear-gradient(to bottom,#08090b55,transparent)}
+header.solid{box-shadow:0 4px 26px #0d0a081a}
+.burger{height:12px;border-block-width:2px;width:26px}
+.gate .journalGate,.gate .sound,.hero .sound{font-size:13px;font-weight:500;letter-spacing:.01em;min-height:44px;display:inline-flex;align-items:center}
+.gate .bar,.hero .bar{border-color:#ffffff50}
+.gate .bar{min-height:56px}
+.gate .eyebrow,.hero .eyebrow,.courtCover .eyebrow{color:#ffe7bf;text-shadow:0 1px 7px #0008}
+.global .hero .eyebrow,.global .courtCover .eyebrow,.gate .tech .eyebrow{color:#dfecff}
+.door .detail p,.hero article>p,.courtCover p{line-height:1.52;text-wrap:pretty;text-shadow:0 1px 8px #0006}
+.hero article>p{max-width:49ch}
+.hero .bar small{letter-spacing:.08em}
+.hero .bar .dots button:after{background:#fff8}
+.hero .bar .dots button.on:before{height:3px}
+.courtCover{overflow:hidden}
+.courtCover h1,.courtCopy h2,.storyCard h3,.heading h1{text-wrap:balance}
+.courtCover>div:last-child{position:relative}
+.courtCover .text,.storyEnd .text{min-height:44px}
+.courtCopy p{line-height:1.75}
+.courtCopy .keepIdea,.courtCopy .boardLink{min-height:44px}
+.courtNav button{font-variant-numeric:tabular-nums}
+.courtNav button[aria-current=step] small{opacity:1;font-weight:600}
+.courtNav:after,.readingLine{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:3px;pointer-events:none;transform-origin:left;transform:scaleX(0);background:var(--brand,var(--red));z-index:6}
+.readingLine{position:fixed;top:0;bottom:auto}
+.collection .places{margin-bottom:14px;padding-bottom:14px}
+.collection>.boardLink{margin:0 0 24px}
+.collection .storyCard{display:block}
+.collection .storyCard>div{background:var(--night)}
+.storyCard small,.collection .places button{line-height:1.6}
+.journalPage .word{display:flex;align-items:center;gap:0}
+.journalPage .word:before{content:"";width:31px;height:31px;margin-right:9px;background:currentColor;mask:url(/mark.svg) center/contain no-repeat}
+.journalPage .mast a:last-child{border-bottom:1px solid var(--red)}
+.journalPage .reading aside a[aria-current]{color:var(--red);font-weight:600;border-color:currentColor}
+.journalPage .card,.storyCard{opacity:1}
+.journalPage .trail a:hover{text-decoration:underline}
+.journalPage .copy p{line-height:1.75}
+@media(min-width:761px){
+ .hero .bar .dots{gap:7px}
+ .hero .bar .dots button{width:clamp(32px,3.2vw,70px)}
+ .hero article>h1{line-height:1.02}
+ .global .hero article>h1{line-height:.94}
+ .courtCover:before{background:linear-gradient(#0c0805a8,transparent 27%),linear-gradient(55deg,#0c0806f2 0%,#0c08066b 38%,transparent 71%)}
+ .courtCover p{max-width:44ch}
+ .courtStory .courtCopy h2{line-height:1.1}
+ .storyCards .storyCard p{max-width:45ch}
+}
+@media(max-width:760px){
+ .menubtn{justify-content:center;width:44px;height:44px;padding:0;border-radius:50%;background:#10141980;border:1px solid #ffffff80}
+ .menubtn .burger{width:19px;height:9px}
+ .menubtn .labelmenu{display:none}
+ .gate .bar,.hero .bar{gap:4px}
+ .gate .journalGate,.gate .sound,.hero .sound{font-size:12px}
+ .gate .bar{min-height:48px}
+ .door .detail p{font-size:14px;line-height:1.4}
+ .gate .door:before{background:linear-gradient(180deg,#08090b69,transparent 21%,#08090b75 49%,#08090bec 92%)}
+ .gate .door.tech:before{background:linear-gradient(180deg,#09192b1c,#0815289e 47%,#050d18f5 92%)}
+ .hero:before,body.global .hero:before{background:linear-gradient(#080b12a6,transparent 18%,#080b1266 28%,#080b12c9 55%,#080b12f2 91%)}
+ body.global .hero:before{background:linear-gradient(#06111fbf,transparent 17%,#0611218a 30%,#071426cc 52%,#040e1bf5 91%)}
+ .hero article>p{font-size:16px;line-height:1.53;margin:16px 0 22px}
+ .hero .eyebrow,.gate .eyebrow,.courtCover .eyebrow{font-size:10px;letter-spacing:.065em}
+ .hero .bar small{font-size:10px;line-height:1.45}
+ .sceneSep{display:none}
+ .hero .bar #scene{display:block;letter-spacing:.06em;margin-top:2px;color:#fff}
+ .hero .bar{padding-top:8px}
+ .hero .bar .sound{white-space:nowrap}
+ .hero article{padding-bottom:8px}
+ .hero .flex .text,.hero article>.text{min-height:40px}
+ .hero article>br{display:none}
+ .hero article>.text{margin-top:8px}
+ .courtCover .eyebrow{letter-spacing:.025em}
+ .courtCover h1{margin:18px 0}
+ .courtCopy h2{line-height:1.1}
+ .courtNav button{flex:1}
+ .courtNav button[aria-current=step]{flex:1.5;background:var(--alt)}
+ .courtNav button small{font-size:12px}
+ .courtNav button:last-child{min-width:46px}
+ .journalPage .mast{gap:12px}
+ .journalPage .word:before{width:22px;height:22px;margin-right:6px}
+}
+@media(max-width:360px){
+ .journalPage .word:before{display:none}
+ .gate .door .detail p,.gate .bar a,.gate .bar button{font-size:12px}
+ .hero .eyebrow,.gate .eyebrow,.courtCover .eyebrow{font-size:9px;letter-spacing:.01em}
+ .hero .bar small{font-size:9px;letter-spacing:0}
+}
+@keyframes film-in{from{opacity:.48;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cover-in{from{scale:1.045}to{scale:1}}
+@keyframes reading-progress{to{transform:scaleX(1)}}
+@supports(animation-timeline:scroll()){
+ .courtNav:after,.readingLine{animation:reading-progress linear both;animation-timeline:scroll(root block)}
+}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.paused) .arriving{animation:film-in .72s var(--cut)}
+ body:not(.paused) .courtCover>img,body:not(.paused) .courtCover>.photoTile,body:not(.paused) .journalPageCover .art{animation:cover-in 2.4s var(--cut)}
+ .journalPageCover{overflow:hidden}
+ body:not(.paused) .hero>.art{transition:opacity 1.25s var(--cut)}
+ body:not(.paused) .gate:not(.leaving) .door .copy{animation:film-in .85s var(--cut)}
+ body:not(.paused) .gate:not(.leaving) .door.tech .copy{animation-duration:1.1s}
+ body:not(.paused) .storyCard .photoTile,body:not(.paused) .card .art>*{transition:scale 1.2s var(--cut)}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ body:not(.paused) .storyCard:hover .photoTile,body:not(.paused) .card:hover .art>*{scale:1.035}
+}
+body.paused *,body.paused *:before,body.paused *:after{animation:none!important;transition:none!important}
+body.paused .gate .door .art{scale:1}
+body.paused .arriving{opacity:1}
+@media(prefers-reduced-motion:reduce){.sound{display:none!important}}
+html:has(body.paused){scroll-behavior:auto}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ body *,body *:before,body *:after{animation:none!important;transition:none!important}
+ body.paused .hero>.art,body.paused .door .art{animation:none!important}
+}
+
+.specialNav{display:flex;gap:16px 3vw;flex-wrap:wrap;justify-content:space-between;padding:30px var(--pad);background:var(--bg);border-block:1px solid #99877950}
+.specialNav .text{line-height:1.4;padding-block:10px}
+@media(max-width:600px){.specialNav{display:grid;justify-items:start;gap:8px}}

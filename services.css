@@ -1,0 +1,51 @@
+.specialty{width:min(91%,1520px)}
+.specialty .mast{border:none}
+.opening{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:47% 53%;min-height:clamp(500px,74svh,870px)}
+.opening>div:first-child{align-self:center;padding:clamp(32px,5vw,95px)}
+.opening h1{font-size:clamp(48px,5.3vw,102px);line-height:1.02;margin:22px 0}
+.opening small{color:#ebc092}
+.global .opening small{color:#c0d8ea}
+.opening p,.method p{font-size:clamp(16px,1.2vw,21px);max-width:43ch;line-height:1.6}
+.opening .journalPageCover{position:relative;min-height:100%;overflow:hidden}
+.opening img{position:absolute;height:100%;width:100%;object-fit:cover}
+.screening img{width:260%;right:0;object-position:right center}
+.action{display:inline-block;width:fit-content;max-width:100%;border-bottom:1px solid currentColor;padding:9px 0;font-size:15px}
+.opening .action{margin-top:24px}
+.opening .action:hover{color:#fff}
+.options{padding:clamp(48px,7vw,120px) 2vw}
+.options h2{margin-bottom:36px}
+.choiceRow{border-top:1px solid var(--rule);padding:32px 0;display:grid;gap:2vw;grid-template-columns:5% 29% 1fr 20%;align-items:start}
+.choiceRow h3{margin:0}
+.choiceRow .action{justify-self:end;color:var(--red)}
+.method{padding:clamp(26px,4vw,70px);background:#eae2d6;display:grid;grid-template-columns:1.4fr 1fr;gap:7vw}
+.global .method{background:#e4edf2}
+.method p{margin-top:17px}
+.method>div+div{display:grid;align-content:center;gap:12px;min-width:0}
+.method label{margin-top:16px}
+.method input{accent-color:var(--red);padding:0}
+.specialty footer{padding:48px 0}
+.specialty footer nav{display:flex;gap:8px 22px;flex-wrap:wrap;margin-top:12px}
+@media(max-width:900px){.choiceRow{grid-template-columns:6% 1fr 1.4fr}.choiceRow .action{grid-column:3;justify-self:start}.opening h1{font-size:clamp(38px,5vw,60px)}}
+@media(max-width:760px){.opening,.method{display:flex;flex-direction:column;min-height:auto}.opening>div:first-child{padding:26px 21px 34px;width:100%}.opening .journalPageCover{order:-1;height:clamp(215px,33svh,380px);min-height:0}.opening h1{font-size:clamp(38px,9vw,57px)}.opening small{font-size:10px}.choiceRow{grid-template-columns:26px 1fr;gap:12px}.choiceRow p,.choiceRow .action{grid-column:2}.specialty footer nav{display:grid}.method h2{font-size:30px}}
+@media(prefers-reduced-motion:no-preference){html:not(:has(.paused)){scroll-behavior:smooth}}
+.aboutHero{position:relative;display:grid;align-items:end;min-height:75svh;background:#241813;color:white;isolation:isolate;padding:clamp(26px,6vw,96px) 5vw 78px}
+.aboutHero .journalPageCover,.aboutHero:before{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.aboutHero img{width:100%;height:100%;object-fit:cover}
+.aboutHero:before{content:'';z-index:-1;background:linear-gradient(60deg,#170d09f7,#180f0999 43%,transparent 80%),linear-gradient(transparent 60%,#160c0880)}
+.aboutHero h1{font-size:clamp(44px,7.4vw,118px);margin:24px 0;line-height:1}
+.aboutHero p{font-size:clamp(16px,1.3vw,22px);max-width:45ch;margin-bottom:18px}
+.aboutHero small,.about figure figcaption,.paths small{color:#f1d4a9}
+.aboutHero a:hover,.paths a:hover{color:#f1d4a9}
+.credit,.about figure figcaption{position:absolute;bottom:18px;right:4%;font:12px 'Space Mono',monospace}
+.about figure{margin:0}
+.about figure figcaption{background:#201512df;padding:8px 12px;max-width:92%;font-size:10px}
+.about .opening h2,.about .opening p,.paths h2,.paths p{margin-bottom:22px}
+.about .opening h2,.paths h2{margin-top:18px}
+.history,.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw}
+.history>div{border-top:1px solid var(--rule);padding-top:22px}
+.history .action{margin-top:16px}
+.paths{grid-template-columns:1fr 1fr;gap:0;color:white}
+.paths>div{padding:clamp(24px,4vw,68px);background:#311c14;display:flex;flex-direction:column}
+.paths>div+div{background:#102539}
+.paths .action{margin-top:auto}
+@media(max-width:760px){.history,.paths{grid-template-columns:1fr}.history{gap:32px}.aboutHero{min-height:76svh;padding-top:145px}.aboutHero:before{background:linear-gradient(transparent,#190d06ed 70%)}.credit{font-size:10px;left:5vw}.about .opening .journalPageCover{width:100%}}

@@ -1,0 +1,40 @@
+.boardLink.text{display:inline-block;margin:12px 0;padding:9px 0;border-bottom:1px solid currentColor}
+.keepIdea+.boardLink{margin-inline-start:12px}
+.pickGroup{padding:20px 0 0;margin:18px 0;border-top:1px solid #8885}
+.idea,.boardActions{display:flex;align-items:center;gap:14px;margin:18px 0}
+.boardActions{justify-content:space-between;flex-wrap:wrap}
+.idea>div:last-child{min-width:0;overflow-wrap:anywhere}
+.idea p{margin:4px 0;line-height:1.35}
+.idea .text,.follow .text{margin-right:10px;padding:8px 0}
+.idea>button{padding:0;flex:none}
+.miniPhoto{width:clamp(74px,21vw,133px);aspect-ratio:1.45;position:relative;overflow:hidden;flex:none}
+.miniPhoto img{width:100%;height:100%;object-fit:cover}
+.inboxFilters{display:grid;grid-template-columns:2fr 3fr;gap:10px}
+.inboxFilters>div{min-width:0}
+.inboxFilters select,.follow input{min-width:0;width:100%;box-sizing:border-box}
+.follow,.record{overflow-wrap:anywhere}
+.follow form{padding-bottom:12px}
+.follow .pill{margin:12px 8px 0 0}
+#pipeline>[hidden]{display:none}
+
+/* Consultation and scheduling */
+.storyEnd .callPlan{max-width:48ch;font-size:clamp(15px,1.2vw,18px);line-height:1.55}
+.storyEnd .monthlyCall{margin-top:18px;padding:10px 0;border-bottom:1px solid currentColor}
+.callIntro{border-left:2px solid var(--brand);padding:4px 0 4px 15px;margin:18px 0 22px}
+.callIntro p{margin:7px 0;font-size:15px;line-height:1.45}
+.callIntro p:last-child{font-size:13px}
+.resumeBrief{width:100%;padding:14px 12px;background:var(--alt);color:var(--ink);text-align:left}
+.discardBrief{margin:8px 0;font-size:13px}
+#briefForm .flex{flex-wrap:wrap}
+#chosen .pill,#briefForm .pill{white-space:normal;height:auto;min-height:46px;line-height:1.35}
+#slotDays select{width:100%;min-width:0}
+#times{margin-top:12px}
+.callPrep ol{padding:0 0 0 20px;margin:14px 0}
+.callPrep li{margin-bottom:10px;line-height:1.5}
+
+.crmTabs{display:flex;gap:5px;margin:20px 0;flex-wrap:wrap}
+.crmTabs button{border:1px solid var(--brand);padding:10px 8px;font-size:14px;flex:1;text-align:center;white-space:nowrap;min-height:44px}
+.crmTabs [aria-pressed=true]{color:var(--bg);background:var(--brand)}
+
+#pipeline>[data-due="Overdue"] .record{border-left:3px solid #c35134;padding-left:12px}
+#pipeline>[data-due="Overdue"] [data-reminder]{background:#852c19;color:white;padding:3px 7px;border-radius:4px;font-weight:600}
