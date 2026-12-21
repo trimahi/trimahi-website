@@ -3,5 +3,6 @@
 **/.wrangler/**
 **/node_modules/**
 wrangler.*
+canonical.mjs
 package*.json
 README.txt

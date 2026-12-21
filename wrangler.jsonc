@@ -1,7 +1,14 @@
 {
   "name": "trimahi-website",
+  "main": "canonical.mjs",
+  "routes": [
+    { "pattern": "trimahi.homes", "custom_domain": true },
+    { "pattern": "www.trimahi.homes", "custom_domain": true }
+  ],
   "compatibility_date": "2026-01-15",
   "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "directory": "./",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
